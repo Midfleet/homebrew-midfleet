@@ -3,9 +3,9 @@ require "json"
 class Midfleet < Formula
   desc "Turn any AI coding assistant into a dispatchable, nudge-able agent"
   homepage "https://midfleet.io"
-  url "https://registry.npmjs.org/@midfleet/agent/-/agent-0.4.68.tgz"
-  version "0.4.68"
-  sha256 "dcba222a699151207acd60b6d2fe18bae9e5c65271a02fbb9bc8a0ec3f7ae3fb"
+  url "https://registry.npmjs.org/@midfleet/agent/-/agent-0.4.69.tgz"
+  version "0.4.69"
+  sha256 "aacc3e501f46bf8b710dd7f701c6d186599be49e06a4f36af164283dba6ff879"
   license "MIT"
 
   depends_on "node"
